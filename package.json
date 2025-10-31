@@ -1,0 +1,16 @@
+{
+  "name": "smart-career-guidance",
+  "version": "1.0.0",
+  "description": "Signal-Driven Career Pathway Advisor - React (CDN) + Node http server",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["career", "guidance", "react", "node", "skills"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
+
+
